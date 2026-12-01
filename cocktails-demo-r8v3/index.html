@@ -3320,8 +3320,8 @@ $("#countMe").addEventListener("click", e => { const b = e.currentTarget; if (b.
 /* ---------- waitlist: set the link and QR image here ---------- */
 const WAITLIST_URL = "https://tally.so/r/gbMGpM";           /* e.g. "https://forms.example/louder-beta" */
 const WAITLIST_QR  = "img/waitlist-qr.png";           /* e.g. "img/waitlist-qr.png" */
-const FEEDBACK_URL = "";           /* link to the feedback form */
-const FEEDBACK_QR  = "";           /* e.g. "img/feedback-qr.png" */
+const FEEDBACK_URL = "https://tally.so/r/0V6OWj";           /* link to the feedback form */
+const FEEDBACK_QR  = "img/feedback-qr.png";           /* e.g. "img/feedback-qr.png" */
 (() => {
   const b = $("#wlBtn"), q = $("#wlQr");
   if (WAITLIST_URL) b.href = WAITLIST_URL; else b.addEventListener("click", e => { e.preventDefault(); toast("The waitlist link follows (prototype)"); });
